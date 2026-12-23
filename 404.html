@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>L×Box</title>
+<meta name="robots" content="noindex">
+<script>
+var p = location.pathname, m = /^\/lxbox(\/.*)?$/i.exec(p);
+location.replace('/LxBox' + (m && p.slice(0, 6) !== '/LxBox' ? (m[1] || '/') : '/') + (m ? location.search + location.hash : ''));
+</script>
+</head><body><p><a href="https://leadaxe.github.io/LxBox/">L×Box</a></p></body></html>
